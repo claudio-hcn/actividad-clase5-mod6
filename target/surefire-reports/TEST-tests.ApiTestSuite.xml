@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="tests.ApiTestSuite" time="15.165" tests="13" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="17"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="C:\Users\claud\Desktop\Bootcamp-QA\act_m6_c5\target\test-classes;C:\Users\claud\Desktop\Bootcamp-QA\act_m6_c5\target\classes;C:\Users\claud\.m2\repository\io\rest-assured\rest-assured\5.3.2\rest-assured-5.3.2.jar;C:\Users\claud\.m2\repository\org\apache\groovy\groovy\4.0.11\groovy-4.0.11.jar;C:\Users\claud\.m2\repository\org\apache\groovy\groovy-xml\4.0.11\groovy-xml-4.0.11.jar;C:\Users\claud\.m2\repository\org\apache\httpcomponents\httpclient\4.5.13\httpclient-4.5.13.jar;C:\Users\claud\.m2\repository\org\apache\httpcomponents\httpcore\4.4.13\httpcore-4.4.13.jar;C:\Users\claud\.m2\repository\commons-logging\commons-logging\1.2\commons-logging-1.2.jar;C:\Users\claud\.m2\repository\commons-codec\commons-codec\1.11\commons-codec-1.11.jar;C:\Users\claud\.m2\repository\org\apache\httpcomponents\httpmime\4.5.13\httpmime-4.5.13.jar;C:\Users\claud\.m2\repository\org\hamcrest\hamcrest\2.2\hamcrest-2.2.jar;C:\Users\claud\.m2\repository\org\ccil\cowan\tagsoup\tagsoup\1.2.1\tagsoup-1.2.1.jar;C:\Users\claud\.m2\repository\io\rest-assured\json-path\5.3.2\json-path-5.3.2.jar;C:\Users\claud\.m2\repository\org\apache\groovy\groovy-json\4.0.11\groovy-json-4.0.11.jar;C:\Users\claud\.m2\repository\io\rest-assured\rest-assured-common\5.3.2\rest-assured-common-5.3.2.jar;C:\Users\claud\.m2\repository\io\rest-assured\xml-path\5.3.2\xml-path-5.3.2.jar;C:\Users\claud\.m2\repository\org\apache\commons\commons-lang3\3.11\commons-lang3-3.11.jar;C:\Users\claud\.m2\repository\org\junit\jupiter\junit-jupiter\5.10.0\junit-jupiter-5.10.0.jar;C:\Users\claud\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.10.0\junit-jupiter-api-5.10.0.jar;C:\Users\claud\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\claud\.m2\repository\org\junit\platform\junit-platform-commons\1.10.0\junit-platform-commons-1.10.0.jar;C:\Users\claud\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\claud\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.10.0\junit-jupiter-params-5.10.0.jar;C:\Users\claud\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.10.0\junit-jupiter-engine-5.10.0.jar;C:\Users\claud\.m2\repository\org\junit\platform\junit-platform-engine\1.10.0\junit-platform-engine-1.10.0.jar;C:\Users\claud\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.15.2\jackson-databind-2.15.2.jar;C:\Users\claud\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.15.2\jackson-annotations-2.15.2.jar;C:\Users\claud\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.15.2\jackson-core-2.15.2.jar;C:\Users\claud\.m2\repository\org\slf4j\slf4j-simple\2.0.9\slf4j-simple-2.0.9.jar;C:\Users\claud\.m2\repository\org\slf4j\slf4j-api\2.0.9\slf4j-api-2.0.9.jar;"/>
+    <property name="java.vm.vendor" value="Eclipse Adoptium"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://adoptium.net/"/>
+    <property name="user.timezone" value="America/Santiago"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="java.vm.specification.version" value="17"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="CL"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Eclipse Adoptium\jdk-17.0.15.6-hotspot\bin"/>
+    <property name="sun.java.command" value="C:\Users\claud\AppData\Local\Temp\surefire9937535319259911240\surefirebooter-20250825213723966_3.jar C:\Users\claud\AppData\Local\Temp\surefire9937535319259911240 2025-08-25T21-37-23_692-jvmRun1 surefire-20250825213723966_1tmp surefire_0-20250825213723966_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="C:\Users\claud\Desktop\Bootcamp-QA\act_m6_c5\target\test-classes;C:\Users\claud\Desktop\Bootcamp-QA\act_m6_c5\target\classes;C:\Users\claud\.m2\repository\io\rest-assured\rest-assured\5.3.2\rest-assured-5.3.2.jar;C:\Users\claud\.m2\repository\org\apache\groovy\groovy\4.0.11\groovy-4.0.11.jar;C:\Users\claud\.m2\repository\org\apache\groovy\groovy-xml\4.0.11\groovy-xml-4.0.11.jar;C:\Users\claud\.m2\repository\org\apache\httpcomponents\httpclient\4.5.13\httpclient-4.5.13.jar;C:\Users\claud\.m2\repository\org\apache\httpcomponents\httpcore\4.4.13\httpcore-4.4.13.jar;C:\Users\claud\.m2\repository\commons-logging\commons-logging\1.2\commons-logging-1.2.jar;C:\Users\claud\.m2\repository\commons-codec\commons-codec\1.11\commons-codec-1.11.jar;C:\Users\claud\.m2\repository\org\apache\httpcomponents\httpmime\4.5.13\httpmime-4.5.13.jar;C:\Users\claud\.m2\repository\org\hamcrest\hamcrest\2.2\hamcrest-2.2.jar;C:\Users\claud\.m2\repository\org\ccil\cowan\tagsoup\tagsoup\1.2.1\tagsoup-1.2.1.jar;C:\Users\claud\.m2\repository\io\rest-assured\json-path\5.3.2\json-path-5.3.2.jar;C:\Users\claud\.m2\repository\org\apache\groovy\groovy-json\4.0.11\groovy-json-4.0.11.jar;C:\Users\claud\.m2\repository\io\rest-assured\rest-assured-common\5.3.2\rest-assured-common-5.3.2.jar;C:\Users\claud\.m2\repository\io\rest-assured\xml-path\5.3.2\xml-path-5.3.2.jar;C:\Users\claud\.m2\repository\org\apache\commons\commons-lang3\3.11\commons-lang3-3.11.jar;C:\Users\claud\.m2\repository\org\junit\jupiter\junit-jupiter\5.10.0\junit-jupiter-5.10.0.jar;C:\Users\claud\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.10.0\junit-jupiter-api-5.10.0.jar;C:\Users\claud\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\claud\.m2\repository\org\junit\platform\junit-platform-commons\1.10.0\junit-platform-commons-1.10.0.jar;C:\Users\claud\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\claud\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.10.0\junit-jupiter-params-5.10.0.jar;C:\Users\claud\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.10.0\junit-jupiter-engine-5.10.0.jar;C:\Users\claud\.m2\repository\org\junit\platform\junit-platform-engine\1.10.0\junit-platform-engine-1.10.0.jar;C:\Users\claud\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.15.2\jackson-databind-2.15.2.jar;C:\Users\claud\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.15.2\jackson-annotations-2.15.2.jar;C:\Users\claud\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.15.2\jackson-core-2.15.2.jar;C:\Users\claud\.m2\repository\org\slf4j\slf4j-simple\2.0.9\slf4j-simple-2.0.9.jar;C:\Users\claud\.m2\repository\org\slf4j\slf4j-api\2.0.9\slf4j-api-2.0.9.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\claud"/>
+    <property name="user.language" value="es"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2025-04-15"/>
+    <property name="java.home" value="C:\Program Files\Eclipse Adoptium\jdk-17.0.15.6-hotspot"/>
+    <property name="junit.jupiter.execution.parallel.mode.default" value="concurrent"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="C:\Users\claud\Desktop\Bootcamp-QA\act_m6_c5"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\claud\AppData\Local\Temp\surefire9937535319259911240\surefirebooter-20250825213723966_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="17.0.15+6"/>
+    <property name="user.name" value="claud"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="Cp1252"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="java.vendor.version" value="Temurin-17.0.15+6"/>
+    <property name="junit.jupiter.execution.parallel.enabled" value="true"/>
+    <property name="localRepository" value="C:\Users\claud\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://github.com/adoptium/adoptium-support/issues"/>
+    <property name="java.io.tmpdir" value="C:\Users\claud\AppData\Local\Temp\"/>
+    <property name="java.version" value="17.0.15"/>
+    <property name="user.dir" value="C:\Users\claud\Desktop\Bootcamp-QA\act_m6_c5"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Program Files\Eclipse Adoptium\jdk-17.0.15.6-hotspot\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files\Eclipse Adoptium\jdk-17.0.15.6-hotspot\bin;C:\Program Files (x86)\VMware\VMware Player\bin\;C:\Python311\Scripts\;C:\Python311\;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\windows\system32;C:\windows;C:\windows\System32\Wbem;C:\windows\System32\WindowsPowerShell\v1.0\;C:\windows\System32\OpenSSH\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\NVIDIA Corporation\NVIDIA NvDLISR;C:\Program Files\Java\jdk-17\bin;C:\Program Files\MySQL\MySQL Server 8.0\bin;C:\Program Files\Git\cmd;;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\nodejs\;C:\ProgramData\chocolatey\bin;C:\Program Files\dotnet\;C:\Program Files\MySQL\MySQL Shell 8.0\bin\;C:\Users\claud\AppData\Local\Microsoft\WindowsApps;C:\Users\claud\AppData\Local\atom\bin;C:\Users\claud\AppData\Local\Programs\Microsoft VS Code\bin;C:\Program Files\JetBrains\IntelliJ IDEA Community Edition 2021.2.3\bin;;C:\Users\claud\AppData\Local\Microsoft\WindowsApps;C:\Users\claud\AppData\Roaming\npm;C:\Program Files\PostgreSQL\17\bin;C:\Users\claud\AppData\Local\Muse Hub\lib;C:\Program Files\Java\apache-maven-3.9.10\bin;;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="java.vendor" value="Eclipse Adoptium"/>
+    <property name="java.vm.version" value="17.0.15+6"/>
+    <property name="java.specification.maintenance.version" value="1"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="61.0"/>
+  </properties>
+  <testcase name="testGetUserExists" classname="tests.ApiTestSuite" time="3.605">
+    <system-out><![CDATA[🚀 Iniciando suite de pruebas API REST - DataFlow Corp
+Base URL: https://gorest.co.in/public/v2
+⚠️  NOTA: Para GoRest necesitas un token válido desde https://gorest.co.in/consumer/login
+
+📋 Test 1: Verificando usuario existente...
+✅ Usuario existente verificado correctamente - ID: 8084685
+]]></system-out>
+  </testcase>
+  <testcase name="testGetUserNotFound" classname="tests.ApiTestSuite" time="0.565">
+    <system-out><![CDATA[
+📋 Test 2: Verificando usuario inexistente...
+✅ Error 404 manejado correctamente para usuario inexistente
+]]></system-out>
+  </testcase>
+  <testcase name="testGetUsersWithPagination" classname="tests.ApiTestSuite" time="0.776">
+    <system-out><![CDATA[
+📋 Test 3: Verificando listado de usuarios...
+✅ Listado de usuarios verificado correctamente
+]]></system-out>
+  </testcase>
+  <testcase name="testCreateUserSuccess" classname="tests.ApiTestSuite" time="0.682">
+    <system-out><![CDATA[
+📋 Test 3: Registrando nuevo usuario en GoRest...
+✅ Usuario creado exitosamente en GoRest con ID: 8084686
+]]></system-out>
+  </testcase>
+  <testcase name="testCreateUserWithInvalidData" classname="tests.ApiTestSuite" time="0.61">
+    <system-out><![CDATA[
+📋 Test 5: Intentando registrar usuario con datos inválidos...
+✅ Validación de datos inválidos funcionando correctamente
+]]></system-out>
+  </testcase>
+  <testcase name="testCreateUserWithoutAuth" classname="tests.ApiTestSuite" time="0.545">
+    <system-out><![CDATA[
+📋 Test 6: Intentando registro sin autenticación...
+✅ Validación de autenticación funcionando correctamente
+]]></system-out>
+  </testcase>
+  <testcase name="testCreateUserWithDuplicateEmail" classname="tests.ApiTestSuite" time="2.133">
+    <system-out><![CDATA[
+📋 Test 7: Intentando registro con email duplicado...
+✅ Validación de email duplicado funcionando correctamente
+]]></system-out>
+  </testcase>
+  <testcase name="testUpdateUserJob" classname="tests.ApiTestSuite" time="0.6">
+    <system-out><![CDATA[
+📋 Test 8: Actualizando usuario...
+✅ Usuario actualizado correctamente
+]]></system-out>
+  </testcase>
+  <testcase name="testUpdateNonExistentUser" classname="tests.ApiTestSuite" time="0.544">
+    <system-out><![CDATA[
+📋 Test 9: Intentando actualizar usuario inexistente...
+✅ Error 404 para actualización de usuario inexistente manejado correctamente
+]]></system-out>
+  </testcase>
+  <testcase name="testPatchUser" classname="tests.ApiTestSuite" time="0.571">
+    <system-out><![CDATA[
+📋 Test 10: Actualizando parcialmente usuario...
+✅ PATCH completado exitosamente
+]]></system-out>
+  </testcase>
+  <testcase name="testDeleteUser" classname="tests.ApiTestSuite" time="1.87">
+    <system-out><![CDATA[
+📋 Test 11: Eliminando usuario...
+✅ Usuario eliminado correctamente (Status 204)
+]]></system-out>
+  </testcase>
+  <testcase name="testDeleteNonExistentUser" classname="tests.ApiTestSuite" time="0.577">
+    <system-out><![CDATA[
+📋 Test 12: Intentando eliminar usuario inexistente...
+✅ DELETE de usuario inexistente manejado correctamente
+]]></system-out>
+  </testcase>
+  <testcase name="testDeleteWithoutAuth" classname="tests.ApiTestSuite" time="1.742">
+    <system-out><![CDATA[
+📋 Test 13: Intentando eliminar sin autorización...
+✅ Error de autenticación en DELETE manejado correctamente
+]]></system-out>
+  </testcase>
+</testsuite>
